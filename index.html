@@ -261,7 +261,7 @@ section{padding:90px 48px;max-width:1100px;margin:0 auto}
 .sbf{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--teal),var(--blue))}
 
 /* ── SKILLS ─────────────────────────────────────────────────── */
-.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .skill-card{
   background:var(--card);border:1px solid var(--border);
   border-radius:12px;padding:22px;
@@ -349,7 +349,7 @@ section{padding:90px 48px;max-width:1100px;margin:0 auto}
   transform:translateY(-1px);
 }
 
-/* ── EXPERIENCE ───────────────────────────────────────────────
+/* ── EXPERIENCE ── */
 .exp-card{
   background:var(--card);border:1px solid var(--border);
   border-radius:14px;padding:30px 32px;position:relative;overflow:hidden;
@@ -375,7 +375,7 @@ section{padding:90px 48px;max-width:1100px;margin:0 auto}
   content:'▸';position:absolute;left:0;
   color:var(--violet);font-size:11px;line-height:1.9;
 }
-.exp-bullets li strong{color:var(--text);font-weight:500} */
+.exp-bullets li strong{color:var(--text);font-weight:500}
 
 /* ── CERT + EDU ─────────────────────────────────────────────── */
 .ce-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -484,7 +484,7 @@ footer{
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
-    <!-- <a href="#experience">Experience</a> -->
+    <a href="#experience">Experience</a>
     <a href="#contact">Contact</a>
   </div>
   <a href="mailto:thikeaung23@gmail.com" class="nav-cta">Hire Me</a>
@@ -501,7 +501,7 @@ footer{
     <div class="hero-name">Thike <span class="accent">Aung</span></div>
     <div class="hero-role">Cloud &amp; DevOps Engineer</div>
     <p class="hero-desc">
-      I design, automate and secure cloud-native infrastructure on AWS — building CI/CD pipelines, orchestrating Kubernetes workloads, and provisioning infrastructure as code with Terraform.
+      I design, automate and secure cloud-native infrastructure on AWS — building CI/CD pipelines, orchestrating Kubernetes workloads, and provisioning infrastructure as code with Terraform and Ansible.
     </p>
     <div class="hero-btns">
       <a href="#projects" class="btn-primary">
@@ -524,15 +524,15 @@ footer{
       <span class="term-line"><span class="tv">Thike Aung</span> <span class="tc">// DevOps Engineer</span></span>
       <span class="term-line">&nbsp;</span>
       <span class="term-line"><span class="tc">$</span> <span class="tk">cat</span> <span class="ts">skills.yaml</span></span>
-      <span class="term-line"><span class="ta">cloud</span><span class="tc">:</span> <span class="tv">AWS (SAA Certified)</span></span>
+      <span class="term-line"><span class="ta">cloud</span><span class="tc">:</span> <span class="tv">AWS (SAA) · CloudStack</span></span>
       <span class="term-line"><span class="ta">containers</span><span class="tc">:</span> <span class="tv">Docker · Kubernetes</span></span>
       <span class="term-line"><span class="ta">cicd</span><span class="tc">:</span> <span class="tv">GitLab · GitHub Actions</span></span>
-      <span class="term-line"><span class="ta">iac</span><span class="tc">:</span> <span class="tv">Terraform</span></span>
-      <span class="term-line"><span class="ta">security</span><span class="tc">:</span> <span class="tv">IAM · Cross-Account</span></span>
+      <span class="term-line"><span class="ta">iac</span><span class="tc">:</span> <span class="tv">Terraform · Ansible</span></span>
+      <span class="term-line"><span class="ta">security</span><span class="tc">:</span> <span class="tv">IAM · Wazuh · YARA</span></span>
       <span class="term-line"><span class="ta">scripting</span><span class="tc">:</span> <span class="tv">Python · Bash · C++</span></span>
       <span class="term-line">&nbsp;</span>
       <span class="term-line"><span class="tc">$</span> <span class="tk">echo</span> <span class="ts">$LOCATION</span></span>
-      <span class="term-line"><span class="tv">Yangon</span> <span class="tc">🇸🇬</span></span>
+      <span class="term-line"><span class="tv">Yangon</span> <span class="tc">🇲🇲</span></span>
       <span class="term-line">&nbsp;</span>
       <span class="term-line"><span class="tc">$</span> <span class="cursor"></span></span>
     </div>
@@ -556,11 +556,12 @@ footer{
       <h2 class="section-title">Building infrastructure<br>that <em style="font-style:normal;color:var(--teal)">never sleeps</em></h2>
       <p>I'm a <strong>Cloud &amp; DevOps Engineer</strong> based in Yangon with a passion for automation-first thinking. My work lives at the intersection of cloud infrastructure, container orchestration, and secure delivery pipelines.</p>
       <p>From deploying Kubernetes microservices across multi-registry environments to designing cross-account IAM workflows on AWS, I build systems that are <strong>scalable, secure, and self-healing</strong>.</p>
-      <p>Currently holding an <strong>AWS Certified Solutions Architect – Associate</strong> certification and completing my Bachelor of IT at James Cook University Singapore.</p>
+      <p>I work as a Cloud System Engineer at AGB Communication, hold <strong>AWS Solutions Architect – Associate</strong> and <strong>Terraform Associate</strong> certifications, and completed my Bachelor of IT at James Cook University Singapore in 2025.</p>
       <div class="about-highlights">
         <div class="ahl"><span class="ahl-icon">☁️</span> AWS Certified Solutions Architect – Associate (2025–2028)</div>
+        <div class="ahl"><span class="ahl-icon">🏗️</span> HashiCorp Certified: Terraform Associate (2026)</div>
         <div class="ahl"><span class="ahl-icon">🎓</span> B.IT — James Cook University Singapore, 2025</div>
-        <div class="ahl"><span class="ahl-icon">📍</span> Based in Yangon · Open to Recolation &amp; hybrid roles</div>
+        <div class="ahl"><span class="ahl-icon">📍</span> Based in Yangon · Open to Relocation &amp; hybrid roles</div>
       </div>
     </div>
     <div class="reveal">
@@ -583,7 +584,7 @@ footer{
   <div class="section-tag reveal">Tech Stack</div>
   <h2 class="section-title reveal">Tools I work with</h2>
   <p class="section-sub reveal">A curated set of platforms and technologies I use to build, automate and secure modern cloud infrastructure.</p>
-  <div class="skills-grid reveal" style="grid-template-columns:repeat(4,1fr)">
+  <div class="skills-grid reveal">
     <div class="skill-card">
       <div class="sc-icon">⚡</div>
       <div class="sc-name">CI/CD &amp; DevOps</div>
@@ -603,14 +604,14 @@ footer{
     </div>
     <div class="skill-card">
       <div class="sc-icon">☁️</div>
-      <div class="sc-name">Cloud Platforms (AWS)</div>
+      <div class="sc-name">Cloud &amp; Virtualization</div>
       <div class="sc-tags">
         <span class="stag b">EC2</span><span class="stag b">S3</span>
         <span class="stag b">IAM</span><span class="stag b">VPC</span>
         <span class="stag b">RDS</span><span class="stag b">ECR</span>
         <span class="stag b">STS</span><span class="stag">CloudFormation</span>
         <span class="stag">CloudWatch</span><span class="stag">Route 53</span>
-        <span class="stag">ELB</span>
+        <span class="stag">ELB</span><span class="stag t">Apache CloudStack</span><span class="stag t">Proxmox VE</span><span class="stag t">KVM</span>
       </div>
     </div>
     <div class="skill-card">
@@ -618,6 +619,7 @@ footer{
       <div class="sc-name">Infrastructure as Code</div>
       <div class="sc-tags">
         <span class="stag t">Terraform</span>
+        <span class="stag t">Ansible</span>
       </div>
     </div>
     <div class="skill-card">
@@ -625,14 +627,14 @@ footer{
       <div class="sc-name">Security</div>
       <div class="sc-tags">
         <span class="stag v">IAM Roles &amp; Policies</span>
-        <span class="stag v">Cross-Account Access</span>
+        <span class="stag v">Cross-Account Access</span><span class="stag v">Wazuh</span><span class="stag v">YARA</span>
       </div>
     </div>
     <div class="skill-card">
       <div class="sc-icon">📊</div>
       <div class="sc-name">Monitoring &amp; Observability</div>
       <div class="sc-tags">
-        <span class="stag b">CloudWatch</span>
+        <span class="stag b">CloudWatch</span><span class="stag b">Grafana</span><span class="stag b">Prometheus</span><span class="stag b">Zabbix</span>
       </div>
     </div>
     <div class="skill-card">
@@ -756,25 +758,28 @@ footer{
 </section>
 </div>
 
-<!-- ── EXPERIENCE ──────────────────────────────────────────────
+<!-- ── EXPERIENCE ── -->
 <section id="experience">
   <div class="section-tag reveal">Career</div>
   <h2 class="section-title reveal">Work Experience</h2>
   <div class="exp-card reveal">
     <div class="exp-head">
-      <div class="exp-title">Junior IT Engineer</div>
-      <div class="exp-date">Mar 2021 – Oct 2022</div>
+      <div class="exp-title">Cloud System Engineer</div>
+      <div class="exp-date">Apr 2026 – Present</div>
     </div>
-    <div class="exp-company">Myanma Timber Enterprise &nbsp;·&nbsp; Yangon, Myanmar</div>
+    <div class="exp-company">AGB Communication · Yangon, Myanmar</div>
     <ul class="exp-bullets">
-      <li>Delivered end-to-end IT support to <strong>200+ enterprise users</strong>, resolving hardware, software, and network incidents and maintaining SLA targets.</li>
-      <li>Administered AWS resources including <strong>EC2 instance provisioning</strong>, IAM user access control, and security group configuration.</li>
-      <li>Managed and maintained network infrastructure (switches, routers, firewalls), enforcing security protocols and access policies.</li>
-      <li>Maintained internal web application and performed backend updates, reducing downtime through <strong>proactive monitoring and maintenance</strong>.</li>
-      <li>Implemented infrastructure monitoring practices that improved system reliability and reduced average incident response time.</li>
+      <li>Develop a public cloud, <a href="https://www.agbc.cloud" target="_blank" style="color:var(--teal)">AGB Cloud</a>, using Apache CloudStack and deliver cloud services to customers.</li>
+      <li>Manage <strong>100+ servers</strong>, automating provisioning and configuration with Terraform and Ansible.</li>
+      <li>Write the technical documentation and user guides for AGB Cloud.</li>
+      <li>Design, deploy, and maintain public cloud and hybrid infrastructure on AWS (EC2, S3, IAM, VPC, CloudWatch).</li>
+      <li>Operate Proxmox VE and KVM virtualization: VM provisioning, resource allocation and networking.</li>
+      <li>Monitor infrastructure with Grafana, Prometheus, Zabbix and CloudWatch.</li>
+      <li>Secure servers with Wazuh monitoring, and install and monitor YARA.</li>
+      <li>Implement backup and recovery, and work with engineering teams on service launch readiness.</li>
     </ul>
   </div>
-</section> -->
+</section>
 
 <!-- ── CERT + EDU ────────────────────────────────────────────── -->
 <div style="background:var(--deep);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
@@ -801,7 +806,17 @@ footer{
         <span class="cpill">Well-Architected</span>
       </div>
     </div>
-    <div class="edu-card">
+    <div class="cert-card">
+      <div class="cert-icon-row">
+        <div class="cert-logo">TF<br>004</div>
+        <div>
+          <div class="cert-name">HashiCorp Certified: Terraform Associate (004)</div>
+          <div class="cert-valid">Earned 2026</div>
+        </div>
+      </div>
+      <p style="font-size:12.5px;color:var(--muted);line-height:1.7">Infrastructure as Code with Terraform and HCP Terraform.</p>
+    </div>
+    <div class="edu-card" style="grid-column:1/-1">
       <div class="edu-icon-row">
         <div class="edu-badge">🎓</div>
         <div>
@@ -825,7 +840,7 @@ footer{
   <p class="section-sub reveal" style="margin:0 auto 44px">I'm open to full-time roles, freelance projects, and collaborations in Cloud &amp; DevOps engineering.</p>
   <div class="contact-grid reveal">
     <a href="mailto:thikeaung23@gmail.com" class="contact-link">
-      <span class="cl-icon">✉️</span> <span class="__cf_email__" data-cfemail="17637f7e7c7276627970252457707a767e7b3974787a">[email&#160;protected]</span>
+      <span class="cl-icon">✉️</span> thikeaung23@gmail.com
     </a>
     <a href="tel:+6580756642" class="contact-link">
       <span class="cl-icon">📱</span> +65 8075 6642
@@ -841,7 +856,7 @@ footer{
 
 <!-- ── FOOTER ────────────────────────────────────────────────── -->
 <footer>
-  <div class="foot-mono">© 2025 Thike Aung · Cloud &amp; DevOps Engineer</div>
+  <div class="foot-mono">© 2026 Thike Aung · Cloud &amp; DevOps Engineer</div>
   <div class="foot-mono">Yangon YGN</div>
 </footer>
 
@@ -855,7 +870,6 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, {threshold:0.08, rootMargin:'0px 0px -30px 0px'});
 revealEls.forEach(el => observer.observe(el));
-
-// Smooth active nav
-const sections = document.querySelectorAll('section[id], div[id]');
-const navLinks = document.querySelectorAll('.nav-links a');
+</script>
+</body>
+</html>
